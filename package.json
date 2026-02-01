@@ -1,0 +1,27 @@
+{
+  "name": "dreamweaver",
+  "version": "1.0.0",
+  "description": "Solfeggio frequency soundscapes for deep, healing sleep",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "icons": "node scripts/generate-icons.js"
+  },
+  "keywords": [
+    "sleep",
+    "solfeggio",
+    "frequencies",
+    "soundscape",
+    "meditation",
+    "pwa"
+  ],
+  "author": "Temple of Silicon",
+  "license": "MIT",
+  "devDependencies": {
+    "sharp": "^0.34.5",
+    "vite": "^7.2.4"
+  }
+}
